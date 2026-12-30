@@ -1,0 +1,112 @@
+{
+  "de_DE": {
+    "LOC_START_DISTANCE_MAJOR_CIVS": "Min. Startabstand zwischen Spielern",
+    "LOC_START_DISTANCE_MAJOR_CIVS_DESCRIPTION": "Mindestabstand zwischen den Startpositionen der Spieler. Bei hohen Werten (über 15) kann die Platzierung auf manchen Karten fehlschlagen, und die Grenze wird für einzelne Zivilisationen ignoriert.",
+    "LOC_START_DISTANCE_MINOR_CIVS": "Min. Abstand zwischen Stadtstaaten",
+    "LOC_START_DISTANCE_MINOR_CIVS_DESCRIPTION": "Mindestabstand zwischen Stadtstaaten. Bei hohen Werten (über 10) können auf manchen Karten einige Stadtstaaten näher als dieser Abstand starten.",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS": "Min. Abstand zwischen Spielern & Stadtstaaten",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS_DESCRIPTION": "Mindestabstand zwischen Spielern und Stadtstaaten. Bei hohen Werten (über 10) können auf manchen Karten einige Stadtstaaten näher als dieser Abstand starten.",
+    "LOC_START_DISTANCE_MAP_EDGE": "Min. Abstand der Spieler zum Kartenrand",
+    "LOC_START_DISTANCE_MAP_EDGE_DESCRIPTION": "Mindestanzahl an Feldern zwischen dem Start eines Spielers und dem oberen oder unteren Kartenrand sowie dem linken oder rechten Rand bei Karten ohne Umlauf. 0 (Basisspiel) setzt keine Grenze. Bei hohen Werten kann die Platzierung auf kleineren Karten fehlschlagen, und die Grenze wird für einzelne Zivilisationen ignoriert."
+  },
+  "es_ES": {
+    "LOC_START_DISTANCE_MAJOR_CIVS": "Dist. mín. de inicio entre jugadores",
+    "LOC_START_DISTANCE_MAJOR_CIVS_DESCRIPTION": "Distancia mínima de inicio entre jugadores. Si se establece alta (más de 15), la colocación puede fallar en ciertos mapas y el límite se ignorará para algunas civilizaciones.",
+    "LOC_START_DISTANCE_MINOR_CIVS": "Dist. mín. entre ciudades-estado",
+    "LOC_START_DISTANCE_MINOR_CIVS_DESCRIPTION": "Distancia mínima entre ciudades-estado. Si se establece alta (más de 10), en ciertos mapas algunas ciudades-estado pueden empezar más cerca de lo elegido.",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS": "Dist. mín. entre jugadores y ciudades-estado",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS_DESCRIPTION": "Distancia mínima entre jugadores y ciudades-estado. Si se establece alta (más de 10), en ciertos mapas algunas ciudades-estado pueden empezar más cerca de lo elegido.",
+    "LOC_START_DISTANCE_MAP_EDGE": "Dist. mín. de los jugadores al borde del mapa",
+    "LOC_START_DISTANCE_MAP_EDGE_DESCRIPTION": "Número mínimo de casillas entre el inicio de un jugador y el borde superior o inferior del mapa, y el izquierdo o derecho en mapas sin envoltura. 0 (juego base) no añade límite. Si se establece alto, la colocación puede fallar en mapas pequeños y el límite se ignorará para algunas civilizaciones."
+  },
+  "fr_FR": {
+    "LOC_START_DISTANCE_MAJOR_CIVS": "Dist. min. de départ entre joueurs",
+    "LOC_START_DISTANCE_MAJOR_CIVS_DESCRIPTION": "Distance de départ minimale entre les joueurs. Si elle est élevée (plus de 15), le placement peut échouer sur certaines cartes et la limite sera ignorée pour certaines civilisations.",
+    "LOC_START_DISTANCE_MINOR_CIVS": "Dist. min. entre cités-États",
+    "LOC_START_DISTANCE_MINOR_CIVS_DESCRIPTION": "Distance minimale entre les cités-États. Si elle est élevée (plus de 10), certaines cités-États peuvent commencer plus près que cette distance sur certaines cartes.",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS": "Dist. min. entre joueurs & cités-États",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS_DESCRIPTION": "Distance minimale entre les joueurs et les cités-États. Si elle est élevée (plus de 10), certaines cités-États peuvent commencer plus près que cette distance sur certaines cartes.",
+    "LOC_START_DISTANCE_MAP_EDGE": "Dist. min. des joueurs au bord de la carte",
+    "LOC_START_DISTANCE_MAP_EDGE_DESCRIPTION": "Nombre minimal de cases entre le départ d'un joueur et le bord supérieur ou inférieur de la carte, et le bord gauche ou droit sur les cartes sans bouclage. 0 (jeu de base) n'ajoute aucune limite. Si elle est élevée, le placement peut échouer sur les petites cartes et la limite sera ignorée pour certaines civilisations."
+  },
+  "it_IT": {
+    "LOC_START_DISTANCE_MAJOR_CIVS": "Dist. min. di partenza tra giocatori",
+    "LOC_START_DISTANCE_MAJOR_CIVS_DESCRIPTION": "Distanza minima di partenza tra i giocatori. Se impostata alta (oltre 15), il posizionamento può fallire su alcune mappe e il limite verrà ignorato per alcune civiltà.",
+    "LOC_START_DISTANCE_MINOR_CIVS": "Dist. min. tra città-stato",
+    "LOC_START_DISTANCE_MINOR_CIVS_DESCRIPTION": "Distanza minima tra le città-stato. Se impostata alta (oltre 10), su alcune mappe certe città-stato possono iniziare più vicine di questa distanza.",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS": "Dist. min. tra giocatori & città-stato",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS_DESCRIPTION": "Distanza minima tra giocatori e città-stato. Se impostata alta (oltre 10), su alcune mappe certe città-stato possono iniziare più vicine di questa distanza.",
+    "LOC_START_DISTANCE_MAP_EDGE": "Dist. min. dei giocatori dal bordo della mappa",
+    "LOC_START_DISTANCE_MAP_EDGE_DESCRIPTION": "Numero minimo di caselle tra la partenza di un giocatore e il bordo superiore o inferiore della mappa, e quello sinistro o destro sulle mappe senza avvolgimento. 0 (gioco base) non aggiunge limiti. Se impostato alto, il posizionamento può fallire sulle mappe piccole e il limite verrà ignorato per alcune civiltà."
+  },
+  "ja_JP": {
+    "LOC_START_DISTANCE_MAJOR_CIVS": "プレイヤー間の最小開始距離",
+    "LOC_START_DISTANCE_MAJOR_CIVS_DESCRIPTION": "プレイヤー間の最小開始距離です。高く設定すると(15超)、マップによっては配置に失敗し、一部の文明ではこの制限が無視されます。",
+    "LOC_START_DISTANCE_MINOR_CIVS": "都市国家間の最小距離",
+    "LOC_START_DISTANCE_MINOR_CIVS_DESCRIPTION": "都市国家間の最小距離です。高く設定すると(10超)、マップによっては一部の都市国家がこの距離より近くに配置されることがあります。",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS": "プレイヤーと都市国家間の最小距離",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS_DESCRIPTION": "プレイヤーと都市国家間の最小距離です。高く設定すると(10超)、マップによっては一部の都市国家がこの距離より近くに配置されることがあります。",
+    "LOC_START_DISTANCE_MAP_EDGE": "プレイヤーのマップ端からの最小距離",
+    "LOC_START_DISTANCE_MAP_EDGE_DESCRIPTION": "プレイヤーの開始位置とマップの上端または下端(循環しないマップでは左端または右端も)との間の最小タイル数です。0(基本ゲーム)では制限なしです。高く設定すると、小さいマップで配置に失敗し、一部の文明では制限が無視されます。"
+  },
+  "ko_KR": {
+    "LOC_START_DISTANCE_MAJOR_CIVS": "플레이어 간 최소 시작 거리",
+    "LOC_START_DISTANCE_MAJOR_CIVS_DESCRIPTION": "플레이어 간 최소 시작 거리입니다. 높게 설정하면(15 초과) 일부 지도에서 배치에 실패할 수 있으며 일부 문명에는 제한이 무시됩니다.",
+    "LOC_START_DISTANCE_MINOR_CIVS": "도시 국가 간 최소 거리",
+    "LOC_START_DISTANCE_MINOR_CIVS_DESCRIPTION": "도시 국가 간 최소 거리입니다. 높게 설정하면(10 초과) 일부 지도에서 일부 도시 국가가 이 거리보다 가까이에서 시작할 수 있습니다.",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS": "플레이어와 도시 국가 간 최소 거리",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS_DESCRIPTION": "플레이어와 도시 국가 간 최소 거리입니다. 높게 설정하면(10 초과) 일부 지도에서 일부 도시 국가가 이 거리보다 가까이에서 시작할 수 있습니다.",
+    "LOC_START_DISTANCE_MAP_EDGE": "플레이어의 지도 가장자리 최소 거리",
+    "LOC_START_DISTANCE_MAP_EDGE_DESCRIPTION": "플레이어 시작 위치와 지도의 위쪽 또는 아래쪽 가장자리(순환하지 않는 지도에서는 왼쪽 또는 오른쪽 포함) 사이의 최소 타일 수입니다. 0(기본 게임)은 제한이 없습니다. 높게 설정하면 작은 지도에서 배치에 실패할 수 있고 일부 문명에는 제한이 무시됩니다."
+  },
+  "pl_PL": {
+    "LOC_START_DISTANCE_MAJOR_CIVS": "Min. odległość startowa między graczami",
+    "LOC_START_DISTANCE_MAJOR_CIVS_DESCRIPTION": "Minimalna odległość startowa między graczami. Przy wysokiej wartości (powyżej 15) rozmieszczenie może się nie udać na niektórych mapach, a limit zostanie zignorowany dla niektórych cywilizacji.",
+    "LOC_START_DISTANCE_MINOR_CIVS": "Min. odległość między miastami-państwami",
+    "LOC_START_DISTANCE_MINOR_CIVS_DESCRIPTION": "Minimalna odległość między miastami-państwami. Przy wysokiej wartości (powyżej 10) na niektórych mapach część miast-państw może zaczynać bliżej, niż wynosi ta odległość.",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS": "Min. odległość między graczami a miastami-państwami",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS_DESCRIPTION": "Minimalna odległość między graczami a miastami-państwami. Przy wysokiej wartości (powyżej 10) na niektórych mapach część miast-państw może zaczynać bliżej, niż wynosi ta odległość.",
+    "LOC_START_DISTANCE_MAP_EDGE": "Min. odległość graczy od krawędzi mapy",
+    "LOC_START_DISTANCE_MAP_EDGE_DESCRIPTION": "Minimalna liczba pól między startem gracza a górną lub dolną krawędzią mapy oraz lewą lub prawą na mapach bez zawijania. 0 (gra podstawowa) nie dodaje limitu. Przy wysokiej wartości rozmieszczenie może się nie udać na małych mapach, a limit zostanie zignorowany dla niektórych cywilizacji."
+  },
+  "pt_BR": {
+    "LOC_START_DISTANCE_MAJOR_CIVS": "Dist. mín. de início entre jogadores",
+    "LOC_START_DISTANCE_MAJOR_CIVS_DESCRIPTION": "Distância mínima de início entre jogadores. Se definida alta (acima de 15), o posicionamento pode falhar em certos mapas e o limite será ignorado para algumas civilizações.",
+    "LOC_START_DISTANCE_MINOR_CIVS": "Dist. mín. entre cidades-estado",
+    "LOC_START_DISTANCE_MINOR_CIVS_DESCRIPTION": "Distância mínima entre cidades-estado. Se definida alta (acima de 10), em certos mapas algumas cidades-estado podem começar mais perto do que essa distância.",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS": "Dist. mín. entre jogadores & cidades-estado",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS_DESCRIPTION": "Distância mínima entre jogadores e cidades-estado. Se definida alta (acima de 10), em certos mapas algumas cidades-estado podem começar mais perto do que essa distância.",
+    "LOC_START_DISTANCE_MAP_EDGE": "Dist. mín. dos jogadores à borda do mapa",
+    "LOC_START_DISTANCE_MAP_EDGE_DESCRIPTION": "Número mínimo de casas entre o início de um jogador e a borda superior ou inferior do mapa, e a esquerda ou direita em mapas sem continuidade. 0 (jogo base) não adiciona limite. Se definido alto, o posicionamento pode falhar em mapas pequenos e o limite será ignorado para algumas civilizações."
+  },
+  "ru_RU": {
+    "LOC_START_DISTANCE_MAJOR_CIVS": "Мин. стартовое расстояние между игроками",
+    "LOC_START_DISTANCE_MAJOR_CIVS_DESCRIPTION": "Минимальное стартовое расстояние между игроками. При высоком значении (более 15) размещение может не удаться на некоторых картах, а ограничение будет игнорироваться для некоторых цивилизаций.",
+    "LOC_START_DISTANCE_MINOR_CIVS": "Мин. расстояние между городами-государствами",
+    "LOC_START_DISTANCE_MINOR_CIVS_DESCRIPTION": "Минимальное расстояние между городами-государствами. При высоком значении (более 10) на некоторых картах часть городов-государств может начать ближе этого расстояния.",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS": "Мин. расстояние между игроками & городами-государствами",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS_DESCRIPTION": "Минимальное расстояние между игроками и городами-государствами. При высоком значении (более 10) на некоторых картах часть городов-государств может начать ближе этого расстояния.",
+    "LOC_START_DISTANCE_MAP_EDGE": "Мин. расстояние игроков до края карты",
+    "LOC_START_DISTANCE_MAP_EDGE_DESCRIPTION": "Минимальное число клеток между стартом игрока и верхним или нижним краем карты, а на незамкнутых картах также левым или правым. 0 (базовая игра) не добавляет ограничения. При высоком значении размещение может не удаться на малых картах, а ограничение будет игнорироваться для некоторых цивилизаций."
+  },
+  "zh_Hans_CN": {
+    "LOC_START_DISTANCE_MAJOR_CIVS": "玩家之间的最小起始距离",
+    "LOC_START_DISTANCE_MAJOR_CIVS_DESCRIPTION": "玩家之间的最小起始距离。设置过高(超过15)时,在某些地图上可能无法完成定位,且部分文明会忽略此限制。",
+    "LOC_START_DISTANCE_MINOR_CIVS": "城邦之间的最小距离",
+    "LOC_START_DISTANCE_MINOR_CIVS_DESCRIPTION": "城邦之间的最小距离。设置过高(超过10)时,在某些地图上部分城邦的起始位置可能比该距离更近。",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS": "玩家与城邦之间的最小距离",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS_DESCRIPTION": "玩家与城邦之间的最小距离。设置过高(超过10)时,在某些地图上部分城邦的起始位置可能比该距离更近。",
+    "LOC_START_DISTANCE_MAP_EDGE": "玩家与地图边缘的最小距离",
+    "LOC_START_DISTANCE_MAP_EDGE_DESCRIPTION": "玩家起始位置与地图上边缘或下边缘(在不环绕的地图上还包括左边缘或右边缘)之间的最小格数。0(基础游戏)表示不设限制。设置过高时,在较小的地图上可能无法完成定位,且部分文明会忽略此限制。"
+  },
+  "zh_Hant_HK": {
+    "LOC_START_DISTANCE_MAJOR_CIVS": "玩家之間的最小起始距離",
+    "LOC_START_DISTANCE_MAJOR_CIVS_DESCRIPTION": "玩家之間的最小起始距離。設定過高(超過15)時,在某些地圖上可能無法完成定位,且部分文明會忽略此限制。",
+    "LOC_START_DISTANCE_MINOR_CIVS": "城邦之間的最小距離",
+    "LOC_START_DISTANCE_MINOR_CIVS_DESCRIPTION": "城邦之間的最小距離。設定過高(超過10)時,在某些地圖上部分城邦的起始位置可能比該距離更近。",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS": "玩家與城邦之間的最小距離",
+    "LOC_START_DISTANCE_MINOR_MAJOR_CIVS_DESCRIPTION": "玩家與城邦之間的最小距離。設定過高(超過10)時,在某些地圖上部分城邦的起始位置可能比該距離更近。",
+    "LOC_START_DISTANCE_MAP_EDGE": "玩家與地圖邊緣的最小距離",
+    "LOC_START_DISTANCE_MAP_EDGE_DESCRIPTION": "玩家起始位置與地圖上邊緣或下邊緣(在不環繞的地圖上還包括左邊緣或右邊緣)之間的最小格數。0(基礎遊戲)表示不設限制。設定過高時,在較小的地圖上可能無法完成定位,且部分文明會忽略此限制。"
+  }
+}

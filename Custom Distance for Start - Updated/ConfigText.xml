@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+  
+    <Replace Tag="LOC_START_DISTANCE_MAJOR_CIVS" Language="en_US">
+      <Text>Min. starting distance between players</Text>
+    </Replace>
+    <Replace Tag="LOC_START_DISTANCE_MAJOR_CIVS_DESCRIPTION" Language="en_US">
+      <Text>Minimum starting distance between players. If set high (over 15), positioning may fail on certain maps and limit will be ignored for certain civs.</Text>
+    </Replace>
+  
+    <Replace Tag="LOC_START_DISTANCE_MINOR_CIVS" Language="en_US">
+      <Text>Min. distance between city-states</Text>
+    </Replace>
+    <Replace Tag="LOC_START_DISTANCE_MINOR_CIVS_DESCRIPTION" Language="en_US">
+      <Text>Minimum distance between city-states. If set high (over 10), some city-states may start closer than this distance on certain maps.</Text>
+    </Replace>
+  
+    <Replace Tag="LOC_START_DISTANCE_MINOR_MAJOR_CIVS" Language="en_US">
+      <Text>Min. distance between players & city-states</Text>
+    </Replace>
+    <Replace Tag="LOC_START_DISTANCE_MINOR_MAJOR_CIVS_DESCRIPTION" Language="en_US">
+      <Text>Minimum distance between players & city-states. If set high (over 10), some city-states may start closer than this distance on certain maps.</Text>
+    </Replace>
+
+    <Replace Tag="LOC_START_DISTANCE_MAP_EDGE" Language="en_US">
+      <Text>Min. distance from map edge for players</Text>
+    </Replace>
+    <Replace Tag="LOC_START_DISTANCE_MAP_EDGE_DESCRIPTION" Language="en_US">
+      <Text>Minimum number of tiles between a player's start and the top or bottom edge of the map, and the left or right edge on maps that do not wrap. 0 (Base Game) adds no limit. If set high, positioning may fail on smaller maps and the limit will be ignored for certain civs.</Text>
+    </Replace>
+	
+  </LocalizedText>
+</GameData>
